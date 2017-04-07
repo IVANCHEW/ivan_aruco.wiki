@@ -1,6 +1,8 @@
 ## INSTRUCTIONS
 
-**STEP 1:** Start the Kinect One Driver (This package uses the driver developed by IAI Kinect).
+**STEP 1:** Start the Kinect One Driver (This package uses the driver developed by [IAI Kinect](https://github.com/code-iai/iai_kinect2)).
+
+    roslaunch kinect2_bridge kinect2_bridge.launch 
 
 **STEP 2:** Start the recorder. The .bag file will be saved into your package's directory by default.
 
@@ -30,6 +32,9 @@
 
 	pcl::PointCloud<PointType>::Ptr cloud (new pcl::PointCloud<PointType>);
 	dm.getCloud(cloud);
+	sensor_msgs::PointCloud2 cloud_msg_ros;
+	pcl::toROSMsg(*cloud, cloud_msg_ros);
+	bag.write("cloud", ros::Time::now(), cloud_msg_ros);
 
 **Retrieval of cv::Mat and pcl objects from ROS bag**
 
