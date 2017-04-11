@@ -15,9 +15,13 @@ The image processing task in this analysis is the determination of circular mark
 ![Corresponding Point Cloud Index](https://ivanchewproject.files.wordpress.com/2017/04/markers_detectedcloud.png)
 ## CODES
 
-The launch file can be initiated as: 
+Example Launch File Statement: 
 
     roslaunch ivan_aruco rosbag_analysis.launch bag_name_:=hanger4.bag viewer_off_:=true delay_time_:=0.04
+
+Example Launch File Statement (For ARUCO):
+
+    roslaunch ivan_aruco rosbag_analysis.launch bag_name_:=xu2.bag viewer_off_:=true delay_time_:=0.04 aruco_detection_:=true
 
 Settings parameters:
 * delay_time_, default value = 0.02. This parameter is used to control the visualisation's frame rate.
