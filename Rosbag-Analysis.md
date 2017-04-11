@@ -8,11 +8,16 @@ The launch file will launch two nodes, the rosbag_replay node which retrieves a 
 
 The second node is replay_analysis.cpp. The node subscribes to the topics mentioned above and utilises the data_manager class. It converts the ROS msgs into openCV and PCL objects, loads them into the data_manager and initiates image processing. The node then visualises the results.
 
+The image processing task in this analysis is the determination of circular markers in the scene and determining the corresponding points in the point cloud.
+
+![Detected Markers](https://ivanchewproject.files.wordpress.com/2017/04/markers_detectedimage.png)
+
+![Corresponding Point Cloud Index](https://ivanchewproject.files.wordpress.com/2017/04/markers_detectedcloud.png)
 ## CODES
 
 The launch file can be initiated as: 
 
-roslaunch ivan_aruco rosbag_analysis.launch bag_name_:=hanger4.bag viewer_off_:=true delay_time_:=0.04
+    roslaunch ivan_aruco rosbag_analysis.launch bag_name_:=hanger4.bag viewer_off_:=true delay_time_:=0.04
 
 Settings parameters:
 * delay_time_, default value = 0.02. This parameter is used to control the visualisation's frame rate.
