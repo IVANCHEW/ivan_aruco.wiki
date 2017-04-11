@@ -33,3 +33,4 @@ Available image processing parameters:
 * contour_area_max_, default value = 500
 * contour_ratio_min_, default value = 6
 * contour_ratio_max_, default value = 9
+* aruco_detection_, default value = false. Toggle true to identify ARUCO DICT_6X6_250 instead of the circular markers.
