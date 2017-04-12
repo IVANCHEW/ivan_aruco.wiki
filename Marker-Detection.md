@@ -2,7 +2,7 @@
 
 The Fiducial Markers used by our RGB-D Pose Estimation uses a simple design without unique identification features. Its primary purpose is to allow the computer to compute its center with the lowest computational cost. Therefore, the complexity of its design was minimised, and focus was put on permitting the most efficient methods of segmentisation.
 
-![Marker](https://ivanchewproject.files.wordpress.com/2017/04/marker-detection31.png)
+![Marker](https://ivanchewproject.files.wordpress.com/2017/04/single_marker.jpg)
 
 ## DESIGN EXPLANATION
 
@@ -12,7 +12,7 @@ The Fiducial Markers used by our RGB-D Pose Estimation uses a simple design with
 
 ## DETECTION PIPELINE
 
-![Detection Pipeline](blob:https://wordpress.com/7e0e282a-ec27-4b73-b6a7-578fb1083070)
+![Detection Pipeline](https://ivanchewproject.files.wordpress.com/2017/04/marker-detection31.png)
 
 **Step 1:** The image is blurred to remove noise. This procedure is useful for grainy images or images taken in low light. However for small markers, this step should be avoided as it could blur out important features.
 
