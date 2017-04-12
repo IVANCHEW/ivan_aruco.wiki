@@ -4,7 +4,7 @@
 
     roslaunch kinect2_bridge kinect2_bridge.launch 
 
-**STEP 2:** Start the recorder. The .bag file will be saved into your package's directory by default.
+**STEP 2:** Start the recorder. The .bag file will be **saved into your package's directory** by default.
 
 	roslaunch ivan_aruco kinect_recorder.launch bag_name_:=new_save.bag image_topic_:=/kinect2/sd/image_color_rect point_cloud_topic_:=/kinect2/sd/points
 
