@@ -12,3 +12,16 @@ The Fiducial Markers used by our RGB-D Pose Estimation uses a simple design with
 
 ## DETECTION PIPELINE
 
+![Detection Pipeline](blob:https://wordpress.com/7e0e282a-ec27-4b73-b6a7-578fb1083070)
+
+**Step 1:** The image is blurred to remove noise. This procedure is useful for grainy images or images taken in low light. However for small markers, this step should be avoided as it could blur out important features.
+
+**Step 2:** A targeted HSV value is specified together with a threshold which allows pixels containing HSV values within the upper and lower limits to be copied onto a binary image. For the marker above,** only the purple pixels are selected, while the green pixels are discarded**.
+
+**Step 3:** The openCV findContours function is used to identify clusters of pixels, together with their separation boundaries.
+
+**Step 4:** A minimum and maximum area is used to filter the detected contours. This allows the selection of clusters that are of the expected marker size. Do note that the range can vary largely if the camera is moved either towards or away from the marker.
+
+**Step 5:* openCV contour objects contain hierarchy data, which gives information on whether a contour (child) is within another contour (parent). This information was used to select only contours with a single child and no parent, which is a characteristic of a circle with one inner circle.
+
+**Step 6:** Lastly, the areas of the parent and child contours are computed, and their ratio determined. A min and max ratio is used to allow only contours that pass this threshold to be confirmed as a marker, eliminating all other false positives.
