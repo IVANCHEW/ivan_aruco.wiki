@@ -2,7 +2,7 @@
 
 The Fiducial Markers used by our RGB-D Pose Estimation uses a simple design without unique identification features. Its primary purpose is to allow the computer to compute its center with the lowest computational cost. Therefore, the complexity of its design was minimised, and focus was put on permitting the most efficient methods of segmentisation.
 
-![Marker](https://ivanchewproject.files.wordpress.com/2017/04/single_marker.jpg)
+![Marker](https://ivanchewproject.files.wordpress.com/2017/04/marker-detection31.png)
 
 ## DESIGN EXPLANATION
 
