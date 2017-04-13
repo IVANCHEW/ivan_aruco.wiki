@@ -63,9 +63,9 @@ After the elements within a descriptor are calculated, they are sorted according
 	}
 	printDescriptors();
 
-[INSERT IMAGE]
+![Accuracy Test](https://ivanchewproject.files.wordpress.com/2017/04/accuracy-test-indexed-med-size.jpg)
 
-In the image containing three markers, the database descriptors will be:
+In the image above containing three markers, the database descriptors will be:
 Marker(0) : 0.080 (1) , 0.200 (2)
 Marker(1) : 0.080 (0) , 0.215 (2)
 Marker(2) : 0.200 (0) , 0.215 (1) 
@@ -74,8 +74,6 @@ Marker(2) : 0.200 (0) , 0.215 (1)
 
 There is no possible way to distinguish the identification of individual markers within a scene as they are all visually uniform (As seen from the image below). To identify them, Step 1 and 2 are first executed to obtain a description of each marker, following which, we attempt to match the scene's marker description with that within a database. A matching description allows us to identify a marker.
 
-![Markers in a scene](https://ivanchewproject.files.wordpress.com/2017/04/live_testday.png)
+![Descriptor Matching](https://ivanchewproject.files.wordpress.com/2017/04/descriptor_matching.jpg)
 
 The following algorithm is used to determine a match. Once a match is found, the search is terminated as it allows us to identify at least three markers; which is sufficient for the pose estimation.
-
-![Descriptor Search Algorithm](https://ivanchewproject.files.wordpress.com/2017/04/algorithm2.png)
