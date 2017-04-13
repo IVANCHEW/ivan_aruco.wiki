@@ -66,9 +66,9 @@ After the elements within a descriptor are calculated, they are sorted according
 ![Accuracy Test](https://ivanchewproject.files.wordpress.com/2017/04/accuracy-test-indexed-med-size.jpg)
 
 In the image above containing three markers, the database descriptors will be:
-Marker(0) : 0.080 (1) , 0.200 (2)
-Marker(1) : 0.080 (0) , 0.215 (2)
-Marker(2) : 0.200 (0) , 0.215 (1) 
+* Marker(0) : 0.080 (1) , 0.200 (2)
+* Marker(1) : 0.080 (0) , 0.215 (2)
+* Marker(2) : 0.200 (0) , 0.215 (1) 
 
 ## STEP 3 AND 4: SEARCH FOR MATCHING DATABASE DESCRIPTORS
 
