@@ -32,6 +32,37 @@ And each element of descriptor i will contain the separation distance between el
 j, calculated as the Euclidean distance.
 
 After the elements within a descriptor are calculated, they are sorted according to magnitude, beginning with the smallest, using an **Insertion Sort** algorithm.
+
+	for (int n=0; n < feature_desc.size() ; n++){
+		bool lowest_score = true;
+		int front_of_index;
+		std::vector <float> sorted_desc;
+		std::vector <int> sorted_index;
+		sorted_desc.push_back(feature_desc[n][0]);
+		sorted_index.push_back(feature_desc_index[n][0]);
+		for (int i=1; i<feature_desc[n].size(); i++){    
+			lowest_score = true;  
+			for (int  j=0 ; j < sorted_desc.size() ; j++){   
+				if(feature_desc[n][i] <= sorted_desc[j]){
+					front_of_index = j;
+					lowest_score = false;
+					break;
+				}       
+			}
+			if (lowest_score==false){
+				sorted_desc.insert(sorted_desc.begin() + front_of_index, feature_desc[n][i]);     
+				sorted_index.insert(sorted_index.begin() + front_of_index, feature_desc_index[n][i]);           
+			}
+			else if(lowest_score==true){
+				sorted_desc.push_back(feature_desc[n][i]);
+				sorted_index.push_back(feature_desc_index[n][i]);
+			}
+		}
+		feature_desc_index[n].swap(sorted_index);
+		feature_desc[n].swap(sorted_desc);
+	}
+	printDescriptors();
+
 [INSERT IMAGE]
 
 In the image containing three markers, the database descriptors will be:
