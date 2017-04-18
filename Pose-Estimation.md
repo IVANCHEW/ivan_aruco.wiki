@@ -1,6 +1,6 @@
 ## INTRODUCTION
 
-
+Once the markers have been detected and identified, we are able to compute an estimated pose.
 
 ## REQUIREMENT
 
@@ -9,4 +9,13 @@
 
 ## PROCESS
 
-**Step 1:** 
+**Step 1:** Correspondence between the two point clouds mentioned above and manually defined. The following PCL package must be included into the code:
+
+**Step 2:** PCL's Geometric Consistency Grouping package is used to estimate a pose using the two point clouds and the correspondence defined. The following PCL package must be included into the code:
+
+    #include <pcl/recognition/cg/geometric_consistency.h>
+
+**Step 3:** If an initial pose estimate is obtained, the two point clouds and the initial estimate is passed through PCL's Iterative Closest Points (ICP) function to refine the pose and get a better estimate.
+
+
+    
