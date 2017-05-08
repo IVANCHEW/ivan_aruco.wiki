@@ -26,3 +26,7 @@ At distances between 1.5m and 1.8m, the measurement "clusters" can be clearly ob
 The distance at which measurements are most repeatable is at a distance of 1.4m from the marker board. At 1.9m from the marker board, the measurement has the least variance. 
 
 Additional experiments were conducted at 1.4m and 1.9m to verify the repeat-ability of the results.
+
+The distribution of the measured between Marker 0 and Marker 1 can be seen below:
+
+![Marker0-1 Distribution](https://ivanchewproject.files.wordpress.com/2017/05/distribution.png)
