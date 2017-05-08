@@ -6,9 +6,9 @@ The Fiducial Markers used by our RGB-D Pose Estimation uses a simple design with
 
 ## DESIGN EXPLANATION
 
-**Colors** : The colors were chosen as they were the least observable color within our working environment. Our marker detection process also uses the HSV color space, and these two colors have the furthest separation distance within the HSV color space to give the greatest possible contrast.
+**Colors** : The colors were chosen as they were the least observable color within our working environment. Our marker detection process also the HSV color space, and these two colors have the furthest separation distance within the HSV color space to give the greatest possible contrast.
 
-**Shape** : A circle was chosen as the basic shape, as the image centroid was an accurate estimate of the actual marker's centroid. Concentric circles were chosen to allow for (1) easier segmentation of the first inner circle from the background and (2) to eliminate false positives by requiring markers to have a pre-defined area ratio between the first and second inner circle.
+**Shape** : A circle was chosen as the basic shape, as the image's center of moment is an accurate estimate of the actual marker's centroid. Concentric circles were chosen to allow for (1) easier segmentation of the first inner circle from the background and (2) to eliminate false positives by requiring markers to have a pre-defined area ratio between the first and second inner circle.
 
 ## DETECTION PIPELINE
 
