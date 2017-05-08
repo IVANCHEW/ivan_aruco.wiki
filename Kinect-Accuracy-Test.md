@@ -27,6 +27,6 @@ The distance at which measurements are most repeatable is at a distance of 1.4m 
 
 Additional experiments were conducted at 1.4m and 1.9m to verify the repeat-ability of the results.
 
-The distribution of the measured between Marker 0 and Marker 1 can be seen below:
+The distribution of the measured between Marker 0 and Marker 1 can be seen below, a best fit polynomial function 2 degrees was determined using the numpy polyfit function:
 
 ![Marker0-1 Distribution](https://ivanchewproject.files.wordpress.com/2017/05/distribution.png)
